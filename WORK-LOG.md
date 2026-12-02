@@ -75,7 +75,7 @@ Evidence root: `D:/ostazi-releases/20261202-human-atlas-sources/qa/`. These resu
 - Browser checks before the final-06 CSS/ARIA patch exercised English default, whole-UI Arabic/RTL and Arabic search; original independent-piece explosion; isolate/return; lung-part selection; the real thyroid reference; illustrative age and motion; section axes; and undo/redo. Responsive portrait and landscape checks are desktop browser evidence only. Final-06 targeted readback passed at 700 × 390 (English, separated header controls, no horizontal overflow) and 390 × 843 (Arabic/RTL, both lungs visible, no horizontal overflow). The independent-reference floor/horizon is absent. Reference auto-rotation exposes aria-pressed=true and can be paused back to false; application error/warning logs were empty. These are desktop-browser viewport tests, not physical-phone or touch-hardware evidence. See final-06-browser.json.
 - Native fullscreen was invoked in the in-app browser, but the browser did not provide a conclusive observable result: **inconclusive**, not a pass. Unsupported AR has a disabled explanatory control; no supported XR hardware was tested. No real-phone screenshots or pinch-performance result exist.
 - The build retains a large-chunk warning (approximately 1.107 MB JavaScript / 306 KB gzip). Successful build, batched rendering and local load observations do not establish low-end-phone frame rate, live-network load time or a clinical-quality claim.
-- Source changes are not yet recorded as a completed commit/push in this checkpoint. The fork exists, but its hosted branch must not be described as containing this working tree until Git readback confirms it.
+- Implementation committed as `5f6047b92b1a2114541ec453df552e88ab1b95fa` (`feat(anatomy): add bilingual Ostazi atlas and licensed organ references`) and pushed to the actual fork branch `origin/codex/ostazi-anatomy-ar`. Git remote readback returned that exact commit. This is source publication only: no Cloudflare deployment, production route or bot link was changed.
 
 ## Deliberately incomplete / evidence limits
 
@@ -89,3 +89,9 @@ Evidence root: `D:/ostazi-releases/20261202-human-atlas-sources/qa/`. These resu
 - DECISION: preserve the exact original Noto Sans Arabic OFL license text, including its inherited line-21 trailing whitespace. The staged whitespace gate excludes only `public/fonts/NotoSansArabic-OFL.txt`; no source, UI or other documentation is exempted. The first all-file staged gate correctly stopped before committing; no license or built payload bytes were changed.
 
 - DECISION: this fork had no configured Git author identity. Use the explicit per-commit role identity `Ostazi automation <automation@ostazi.invalid>` (reserved non-deliverable domain), rather than guessing an owner identity or changing global Git settings. The first commit attempt made no commit and changed no source.
+
+## Source publication closeout
+
+- The implementation commit contains the verified source, licensed derived assets and provenance. A separate documentation-only closeout records the confirmed commit and publication evidence; no functional payload changed after final-06 verification.
+- Git secret/path checks rejected no candidate, and no `.env`, generated build, QA download archive, credentials or student data is tracked. The exact OFL-notice whitespace exception is documented above.
+- The local preview is `http://127.0.0.1:4177/`; it is a local workstation service, not a deployed public URL. Evidence for source and final branch readback is stored externally as `qa/source-publication-final.json`.
