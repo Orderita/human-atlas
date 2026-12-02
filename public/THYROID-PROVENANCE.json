@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent-ct-thyroid-gland-reference",
+  "id": "ct-thyroid-s0189",
+  "anatomicalLabel": "thyroid_gland",
+  "patientSex": "unreported",
+  "renderedSex": "unspecified",
+  "attribution": "Thyroid-gland segmentation, case s0189, TotalSegmentator dataset v2.0.1. Jakob Wasserthal. DOI 10.5281/zenodo.10047292. CC BY 4.0. Adapted as an unsmoothed, undecimated 0.5 isosurface with the original sform, declared coordinate-basis/unit conversion, stage translation and recomputed normals.",
+  "source": {
+    "title": "Dataset with segmentations of 117 important anatomical structures in 1228 CT images",
+    "doi": "10.5281/zenodo.10047292",
+    "version": "2.0.1",
+    "recordPage": "https://zenodo.org/records/10047292",
+    "metadataApi": "https://zenodo.org/api/records/10047292",
+    "licenseId": "cc-by-4.0",
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "creators": [
+      {
+        "name": "Jakob Wasserthal",
+        "affiliation": "University Hospital Basel"
+      }
+    ],
+    "downloadUrl": "https://zenodo.org/records/10047292/files/Totalsegmentator_dataset_v201.zip?download=1",
+    "apiDownloadUrl": "https://zenodo.org/api/records/10047292/files/Totalsegmentator_dataset_v201.zip/content",
+    "archiveBytes": 23581218285,
+    "archiveAdvertisedMd5": "fe250e5718e0a3b5df4c4ea9d58a62fe",
+    "archiveMd5Verified": false,
+    "resolutionPrimarySource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10546353/",
+    "resolutionPrimarySourceQuote": "All images were resampled to 1.5-mm isotropic resolution."
+  },
+  "artifact": {
+    "format": "NIfTI-1 gzip",
+    "bytes": 88261,
+    "sha256": "34bd5856b80c6da0780f07ca88814acf4772a58bf024ab12f897dcbaba6c1993",
+    "crc32": "3ce1c7a5",
+    "anatomicalLabel": "thyroid_gland",
+    "caseId": "s0189",
+    "patientSex": "unreported; source metadata not examined for sex",
+    "archiveEntry": {
+      "name": "s0189/segmentations/thyroid_gland.nii.gz",
+      "zipMethod": 8,
+      "crc32": "3ce1c7a5",
+      "compressedBytes": 4691,
+      "uncompressedBytes": 88261,
+      "localHeaderOffset": 149591461
+    },
+    "publicPath": "models/ct-thyroid-s0189-source.nii.gz"
+  },
+  "nifti": {
+    "headerSize": 348,
+    "datatypeCode": 2,
+    "datatype": "uint8",
+    "dimensions": [
+      254,
+      174,
+      440
+    ],
+    "voxelSpacingMm": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "spatialUnitCode": 0,
+    "labelVoxelCounts": {
+      "0": 19440348,
+      "1": 5892
+    },
+    "nonzeroVoxels": 5892,
+    "binaryLabelsOnly": true,
+    "voxelMin": [
+      114,
+      98,
+      404
+    ],
+    "voxelMax": [
+      153,
+      120,
+      437
+    ],
+    "extentMm": [
+      60,
+      34.5,
+      51
+    ],
+    "volumeMl": 19.8855,
+    "labeledVoxelsTouchImageBoundary": false,
+    "sixConnectedComponentVoxelCounts": [
+      5892
+    ],
+    "qformCode": 0,
+    "sformCode": 2,
+    "sformAffineRows": [
+      [
+        1.499433994293213,
+        -0.04099835082888603,
+        0,
+        -194.10354614257812
+      ],
+      [
+        0.04120389744639397,
+        1.4994395971298218,
+        0,
+        9.93584156036377
+      ],
+      [
+        0,
+        0,
+        1.5,
+        -5.778464317321777
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "spatialUnitsNote": "The raw NIfTI xyzt_units spatial code is0 (unknown), so millimeter interpretation is contextual rather than declared in this header. The official TotalSegmentator paper states that dataset images were resampled to1.5-mm isotropic resolution; this source has pixdim[1..3]=1.5 and is from the official released CT dataset. Preserve this qualification.",
+    "volumeMethod": "Nonzero count times pixdim product; milliliter figure uses millimeter interpretation grounded in the primary TotalSegmentator paper, not the NIfTI unit code.",
+    "spatialUnitsInterpretation": {
+      "unit": "mm",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10546353/",
+      "statement": "The primary TotalSegmentator publication states: All images were resampled to 1.5-mm isotropic resolution. This exact official released CT mask has pixdim1..3 equal1.5. Millimeters are therefore interpreted from dataset context; the source NIfTI unit code itself is0 (unknown).",
+      "headerUnitsDeclared": false,
+      "interpretationBasis": "Primary TotalSegmentator paper and matching official released dataset pixdim"
+    }
+  },
+  "extraction": {
+    "method": "Official public ZIP64 partial retrieval via HTTP Range, all responses206. Parse ZIP64 EOCD; retrieve central directory; locate exact archive entry; retrieve local header plus its raw-deflate payload; inflate ZIP method8 to original gzip NIfTI; verify length and central CRC32. No CT, model inference, authentication, or full ZIP download used.",
+    "centralDirectory": {
+      "bytes": 14203666,
+      "sha256": "ae1a724729594a9e61e4bf4a43c4c48de75bad60531ec95512304e2ea25fba0b",
+      "start": 23567014521,
+      "end": 23581218186,
+      "entries": 147361
+    },
+    "tail": {
+      "bytes": 65536,
+      "sha256": "d227c1529a4c73eee0cc19ec253cc47b954d77a48b44ff22709bf866d5951b0f",
+      "start": 23581152749,
+      "end": 23581218284
+    },
+    "candidateEntryRange": {
+      "start": 149591461,
+      "end": 149597175,
+      "bytes": 5715
+    },
+    "sourceBodyBytesTransferredForAllThreeCandidates": 14283988
+  },
+  "reviewedManifest": {
+    "sha256": "1c42ab07449fb9942e64cdf01846b2d937e10be9b3285efb5764b5c011290333",
+    "fileName": "s0189-manifest.json"
+  },
+  "conversion": {
+    "script": "scripts/import-thyroid-reference.mjs",
+    "sourceMaskModified": false,
+    "algorithm": "Three.js MarchingCubes, binary 0.5 isosurface",
+    "algorithmDependency": {
+      "name": "three",
+      "version": "0.159.0",
+      "license": "MIT",
+      "source": "https://github.com/mrdoob/three.js/blob/r159/examples/jsm/objects/MarchingCubes.js"
+    },
+    "croppedWithZeroMarginVoxels": 3,
+    "cropOrigin": [
+      111,
+      95,
+      401
+    ],
+    "cropResolution": 46,
+    "sourceComponentsRetained": 1,
+    "discardedSourceVoxels": 0,
+    "affine": [
+      [
+        1.499433994293213,
+        -0.04099835082888603,
+        0,
+        -194.10354614257812
+      ],
+      [
+        0.04120389744639397,
+        1.4994395971298218,
+        0,
+        9.93584156036377
+      ],
+      [
+        0,
+        0,
+        1.5,
+        -5.778464317321777
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "sourceCoordinates": "NIfTI RAS: +X right, +Y anterior, +Z superior",
+    "viewerBasis": "[-R,S,A]; +X patient left, +Y superior, +Z anterior toward the shared viewer Front camera; proper right-handed basis conversion (determinant+1), not a reflection",
+    "viewerBasisMatrix": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "sourceSpatialUnitCode": 0,
+    "physicalUnitsInterpretation": {
+      "unit": "mm",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10546353/",
+      "statement": "The primary TotalSegmentator publication states: All images were resampled to 1.5-mm isotropic resolution. This exact official released CT mask has pixdim1..3 equal1.5. Millimeters are therefore interpreted from dataset context; the source NIfTI unit code itself is0 (unknown).",
+      "headerUnitsDeclared": false,
+      "interpretationBasis": "Primary TotalSegmentator paper and matching official released dataset pixdim"
+    },
+    "unitScale": 0.001,
+    "translationMeters": [
+      0.001417579276487231,
+      -0.5994715356826782,
+      -0.17924631303362548
+    ],
+    "stagePlacement": "Center X/Z, base Y=0. Translation only after coordinate convention/unit conversion; no registration to any other dataset.",
+    "sourceSurfaceBoundsMeters": [
+      [
+        -0.03142675833776593,
+        0.5994715356826782,
+        0.16185854402557015
+      ],
+      [
+        0.02859159978479147,
+        0.6504715356826782,
+        0.1966340820416808
+      ]
+    ],
+    "boundsMeters": [
+      [
+        -0.030009178444743156,
+        0,
+        -0.017387768253684044
+      ],
+      [
+        0.030009178444743156,
+        0.050999999046325684,
+        0.017387768253684044
+      ]
+    ],
+    "smoothing": false,
+    "decimation": false,
+    "windingReversed": false,
+    "normals": "Recomputed surface vertex normals, normalized signed16",
+    "vertexCount": 4172,
+    "triangles": 8340,
+    "surfaceVolumeMl": 19.73024997519084,
+    "clinicalReview": false
+  },
+  "preservation": {
+    "hraReferenceCount": 8,
+    "hraPrimitiveCount": 447,
+    "hraCatalogSha256": "64d9854b462f744ab90d16f48e43a874515d99c92e1ff55ea935bfd5b20da354",
+    "bodyParts3DPartCount": 2234,
+    "files": [
+      {
+        "path": "models/atlas.json",
+        "bytes": 1335285,
+        "sha256": "c359f4bcd2cba90b7411d66d5e9fc04dc81294d46cd5c1e8b212c824f2e5bbee"
+      },
+      {
+        "path": "models/body-0.bin",
+        "bytes": 4019496,
+        "sha256": "b33b2b5aac20f35fbf6871f916607bf3c4d386321c8c0fdadcca6b5d24e3641e"
+      },
+      {
+        "path": "models/body-0.bin.gz",
+        "bytes": 2257262,
+        "sha256": "9dcd239ed44bf5b28cad64d2dc5c02a475570ee5706051f383c7c68d6fbc8b1c"
+      },
+      {
+        "path": "models/body-1.bin",
+        "bytes": 4526484,
+        "sha256": "aa077a4675f0d0dd3c9b0af39dc8cf6bcb348c3bf7d283478d4206ce30a5a0de"
+      },
+      {
+        "path": "models/body-1.bin.gz",
+        "bytes": 2299850,
+        "sha256": "0382260e39b6b294f52a77f1d28b5d2493b93bfd665f6d1fd01926ef27473a40"
+      },
+      {
+        "path": "models/body-2.bin",
+        "bytes": 4438056,
+        "sha256": "4b3acfc35b91e4427eaca0e3be897d33f144354342ae0e52a2328b582ca8bdbe"
+      },
+      {
+        "path": "models/body-2.bin.gz",
+        "bytes": 2312911,
+        "sha256": "603773ea025f556e520ac79cd84f07bede9035d786e196a0e6ed2ca73bb15301"
+      },
+      {
+        "path": "models/body-3.bin",
+        "bytes": 4041436,
+        "sha256": "6febb76b50423331f66802a63bb43f04f99ce08129837015910eed43d0719268"
+      },
+      {
+        "path": "models/body-3.bin.gz",
+        "bytes": 2079806,
+        "sha256": "3d7bccd225de90ba4aef4e33f08b6430dc58c929f8dc250217f6fbe2f11e7d53"
+      },
+      {
+        "path": "models/body-4.bin",
+        "bytes": 4020544,
+        "sha256": "0509e6c996fe5b935ace770a5dbf2d83a474330b7e541a844052a080bbf814bb"
+      },
+      {
+        "path": "models/body-4.bin.gz",
+        "bytes": 2075177,
+        "sha256": "01be154bea1460e7b6c02729640e40824aa926e4ec5cd76cca2a922694fa9a30"
+      },
+      {
+        "path": "models/body-5.bin",
+        "bytes": 4022564,
+        "sha256": "32a967198ffed45839968228898f3d246c67f86fb26892c3ae270be30e2f1149"
+      },
+      {
+        "path": "models/body-5.bin.gz",
+        "bytes": 2176648,
+        "sha256": "a1810356e610ad38170c440e5c4fd4e99434152ab76c743616098e1f4ac71624"
+      },
+      {
+        "path": "models/body-6.bin",
+        "bytes": 4035584,
+        "sha256": "1c98dae807210cc51a4abc806134727c9544155cad0cc328cf2e1ae1f954d3ff"
+      },
+      {
+        "path": "models/body-6.bin.gz",
+        "bytes": 2378951,
+        "sha256": "d4ef94ced66b8b61cf640b5b3c206b63bf7cd6c8af9823f8674117d025d0f1bf"
+      },
+      {
+        "path": "models/body-7.bin",
+        "bytes": 4006940,
+        "sha256": "06340f48478eb989cec117a558290c0cd54eeead9641b565cbb8aab255b4e56b"
+      },
+      {
+        "path": "models/body-7.bin.gz",
+        "bytes": 2385857,
+        "sha256": "5efdc3ed4d57335f2631a8563ca810d94e9aa70a9081ca55ce41c912be97c3d4"
+      },
+      {
+        "path": "models/body-8.bin",
+        "bytes": 4028452,
+        "sha256": "18beacfdeadc8ad483d692672aae165f4323704cd7a9bfcbebbd703f5e268e25"
+      },
+      {
+        "path": "models/body-8.bin.gz",
+        "bytes": 2382534,
+        "sha256": "4a8c163c3d4029125c551d9299d96aec511c8269ed33c3109f4461ae658c0622"
+      },
+      {
+        "path": "models/body-9.bin",
+        "bytes": 4018260,
+        "sha256": "0aa8aa09a379a2d759872659a2ef68fc4510ee37e435c4ebc63ee679722a4547"
+      },
+      {
+        "path": "models/body-9.bin.gz",
+        "bytes": 2259266,
+        "sha256": "1babeeb1464594a4e6d4689d2d73338d3e3b38fecb8a2f406820308950935e37"
+      },
+      {
+        "path": "models/body-10.bin",
+        "bytes": 4046108,
+        "sha256": "4a959d998acd35cf88518a0f2f8ab99b42d9f69c7ce0d6a814df315eeac807ac"
+      },
+      {
+        "path": "models/body-10.bin.gz",
+        "bytes": 2249282,
+        "sha256": "24d533fa1da7b52583fd6912722b47130ebff1f505449dee276df0b7107aa5aa"
+      },
+      {
+        "path": "models/body-11.bin",
+        "bytes": 4037528,
+        "sha256": "e8c1afe7f30fe710ad164ec9cd2287a32881606e7eb590af47d76b3f84405027"
+      },
+      {
+        "path": "models/body-11.bin.gz",
+        "bytes": 2319620,
+        "sha256": "be228aec4eaae7f9ad1b8eb461ed06d6c8e813e9fe64ff894ba48409f25ff878"
+      },
+      {
+        "path": "models/body-12.bin",
+        "bytes": 4000292,
+        "sha256": "61a6c8da89bb20df50c575964ac81aa4090eabfc2cb27ad2155aea325f31c6c0"
+      },
+      {
+        "path": "models/body-12.bin.gz",
+        "bytes": 2268977,
+        "sha256": "80eefe006f2372bc79d8ca2388b4f2785a14bff2621d99f4a7b422d63f9eb556"
+      },
+      {
+        "path": "models/body-13.bin",
+        "bytes": 4004548,
+        "sha256": "4c51b6be85d5b705d2b52b79b9ad1cdae0b65ad03c9402a2f2673c7633fd94f3"
+      },
+      {
+        "path": "models/body-13.bin.gz",
+        "bytes": 2165080,
+        "sha256": "37fd7a4cd62fb6031eb300a4b947c80c7b00d2751d78ff464147fb444e1a0307"
+      },
+      {
+        "path": "models/body-14.bin",
+        "bytes": 2300452,
+        "sha256": "58604526a0cd9e7dca4d8587cd9a42f9dd03ec6c4ebbc22a9bf017b31246f7e7"
+      },
+      {
+        "path": "models/body-14.bin.gz",
+        "bytes": 1344908,
+        "sha256": "3968d6e0a1d14f8c39e5ffb1f618c72023f429c41592f6793f0030e60ab3d8b6"
+      },
+      {
+        "path": "HRA-PROVENANCE.json",
+        "bytes": 645362,
+        "sha256": "033beb6be920bd948cd7514fefba3d0015a46378010f1553df928f73c31d493d"
+      },
+      {
+        "path": "models/hra-brain-male-atlas.json",
+        "bytes": 196955,
+        "sha256": "dfcf8603c0d1b636179951ecfde90fa77f1fa5d71e218ed07f035eba6f00ee80"
+      },
+      {
+        "path": "models/hra-brain-male-0.bin",
+        "bytes": 4010900,
+        "sha256": "eb6b0ee599b9a4946b3fc33a2eb55c09fb01eca80fe2b201c9014c3346f6ea87"
+      },
+      {
+        "path": "models/hra-brain-male-0.bin.gz",
+        "bytes": 2707269,
+        "sha256": "8f616c900d87256838b2b706d665112e1ece1819058bb4d00a784d6ba65df964"
+      },
+      {
+        "path": "models/hra-brain-male-1.bin",
+        "bytes": 4049852,
+        "sha256": "8d5903421c151dcfc1f944795c7277c7652c6fd647ce163461d5812a540675b2"
+      },
+      {
+        "path": "models/hra-brain-male-1.bin.gz",
+        "bytes": 2712650,
+        "sha256": "fd1dc2390e37964735950336168fc130cd5bd8b2d68b749e596602bedc2132d5"
+      },
+      {
+        "path": "models/hra-brain-male-2.bin",
+        "bytes": 1985164,
+        "sha256": "86097c9f981f563ef16341a374326ad0d41680639fe5c810b714553bbc8d134e"
+      },
+      {
+        "path": "models/hra-brain-male-2.bin.gz",
+        "bytes": 1318100,
+        "sha256": "3c7961f8ae760c05def61a39942ab1ba03311cdcc7c42ef916c14b7ef739b490"
+      },
+      {
+        "path": "models/hra-eye-male-left-atlas.json",
+        "bytes": 16356,
+        "sha256": "b1898aebde79ed53a12ce7d9fc4984850e37fdafe416bcfe7aa6580275f62461"
+      },
+      {
+        "path": "models/hra-eye-male-left-0.bin",
+        "bytes": 2321692,
+        "sha256": "fd5ad20e66bf30b1787067051a190cc296e50ee560db21e9f5727aba78f89907"
+      },
+      {
+        "path": "models/hra-eye-male-left-0.bin.gz",
+        "bytes": 1381170,
+        "sha256": "680a5ff112120f87aae13a8f4b616e289b24cc9c40b044c65c2064c18e5c3b08"
+      },
+      {
+        "path": "models/hra-eye-male-right-atlas.json",
+        "bytes": 16795,
+        "sha256": "4d4d64bd186825a9d70a79ab4ff3d041876d55ec4dd21bf0e88b0d6d4633616e"
+      },
+      {
+        "path": "models/hra-eye-male-right-0.bin",
+        "bytes": 2323456,
+        "sha256": "8fe8a012fa853f14255432b1d265cb18de4fe1ad2dfd9f738ffdca56aa44f0f1"
+      },
+      {
+        "path": "models/hra-eye-male-right-0.bin.gz",
+        "bytes": 1399227,
+        "sha256": "d4c698e1bc90e8f4e488ebd014d87a77863c99b61355c9c1f14c66bec56d5239"
+      },
+      {
+        "path": "models/hra-heart-male-atlas.json",
+        "bytes": 10414,
+        "sha256": "7b19e0b5d2c608d1cc7ab8493170516aabbcb2c697277b91bfc93a696c7085e9"
+      },
+      {
+        "path": "models/hra-heart-male-0.bin",
+        "bytes": 1077216,
+        "sha256": "df12730cfb80e5e8d58daebe498252a918ff359f0fe8a155eee45ccba29b869c"
+      },
+      {
+        "path": "models/hra-heart-male-0.bin.gz",
+        "bytes": 647661,
+        "sha256": "1a9d0798a5054cc1a89118059a4f1d6404f4f06ea778fe934689dbf2f7d4fd64"
+      },
+      {
+        "path": "models/hra-large-intestine-male-atlas.json",
+        "bytes": 7416,
+        "sha256": "35b96e567be37439b17abd2505d38d732f10eebc71a0f5530dc1355de8a5ef31"
+      },
+      {
+        "path": "models/hra-large-intestine-male-0.bin",
+        "bytes": 563016,
+        "sha256": "9f209f1b7ac45f3fd64276f0437ae67abc80ebe66923ba8e52b491899efd2dd2"
+      },
+      {
+        "path": "models/hra-large-intestine-male-0.bin.gz",
+        "bytes": 335890,
+        "sha256": "100e8077cc7f08a674c85bf70e8f94a7c51ff092ef5fdc15ab72a2fddb4a8a43"
+      },
+      {
+        "path": "models/hra-liver-male-atlas.json",
+        "bytes": 18593,
+        "sha256": "31c755979941ddf3281c6b03b4285fd34a33690548d1b3554c16dee59bb31b69"
+      },
+      {
+        "path": "models/hra-liver-male-0.bin",
+        "bytes": 441932,
+        "sha256": "72260bc5330a6fb6d6e3d966c304448515d70508149924bfaae7a91e25e2c9ee"
+      },
+      {
+        "path": "models/hra-liver-male-0.bin.gz",
+        "bytes": 268463,
+        "sha256": "61b8604308de0f2d19de9622ca65a904ce033c3862a542a78438fb3afb4c9882"
+      },
+      {
+        "path": "models/hra-lung-male-atlas.json",
+        "bytes": 45639,
+        "sha256": "c32c0e8347de127eee526c2fb4e1b5cf51e028132fbf064d03e7de5389711c3b"
+      },
+      {
+        "path": "models/hra-lung-male-0.bin",
+        "bytes": 1882908,
+        "sha256": "8a8f380f6c77e1a7e68010b286b116e201683ff8c97c45c99d5d97a2fbaafc7c"
+      },
+      {
+        "path": "models/hra-lung-male-0.bin.gz",
+        "bytes": 1189723,
+        "sha256": "83cf552f421500587d6b6474b8b0c54f77655d623ca86b39ba4f769230b9cb12"
+      },
+      {
+        "path": "models/hra-small-intestine-male-atlas.json",
+        "bytes": 8132,
+        "sha256": "5912d3cdd21eb166617ce731bc79a889bf88e8ca5b962730c0488a3dc5a92693"
+      },
+      {
+        "path": "models/hra-small-intestine-male-0.bin",
+        "bytes": 487284,
+        "sha256": "d7fd5fcded6539108146b6c8d775ccfff21c6149608d3b7a1f9ac033a14f2ed5"
+      },
+      {
+        "path": "models/hra-small-intestine-male-0.bin.gz",
+        "bytes": 288789,
+        "sha256": "02ba71b144ff9d3a76fd02d94e91797e00070f0aa35f52bba9f5d3350b64d597"
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "path": "models/ct-thyroid-s0189-atlas.json",
+      "bytes": 1543,
+      "sha256": "59f56b9cd470a9d9fd2a80445de12ca4aca94ffcc3703a060a0aca8c244040c9"
+    },
+    {
+      "path": "models/ct-thyroid-s0189-0.bin",
+      "bytes": 175176,
+      "sha256": "daf98ebef828606c069e50783223fff2e7d240ee170d36a77f983cc13f451d59"
+    },
+    {
+      "path": "models/ct-thyroid-s0189-0.bin.gz",
+      "bytes": 67298,
+      "sha256": "35efb72a0fff4175108750be1e37f9b9133d22b61ebd551f6d72a26657176f6c"
+    }
+  ],
+  "limitations": [
+    "Nonempty and no boundary contact do not establish clinical normality or full anatomical completeness.",
+    "Atlas use requires geometry conversion, visual inspection, scale/orientation handling, and separate integration.",
+    "s0322 ands0327 candidates touch the superior image boundary and should not be selected.",
+    "Only partial archive integrity was checked through entry CRC32, artifact SHA256, and central/tail SHA256; full advertised ZIP MD5 was not checked.",
+    "NIfTI spatial-unit code is unknown (0); millimeters are a reviewed contextual interpretation from the primary dataset paper and matching 1.5 isotropic header spacing.",
+    "CT segmentation annotation and 1.5-mm sampling constrain detail; the interpolated surface is an approximation and not a clinical measurement.",
+    "No smoothing, decimation, left/right mirroring, synthetic lobes, inferred replacement anatomy, or thyroid cartilage was used.",
+    "Patient sex is unreported; the gland is not represented as male anatomy.",
+    "No label touching the image boundary is a data check, not proof of full anatomical completeness or normality."
+  ]
+}

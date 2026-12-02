@@ -16,12 +16,27 @@ export const SYSTEMS: {id:SystemId;name:string;color:string;description:string}[
  {id:'integumentary',name:'Body surface',color:'#ba9b7d',description:'The body surface provides an outer anatomical reference. The integumentary system forms a protective barrier and contributes to sensation and temperature regulation.'},
  {id:'connective',name:'Connective tissue',color:'#aec3bb',description:'Cartilage, ligaments, and other connective tissues support, connect, and separate structures. Their roles include stabilizing joints and distributing mechanical loads.'},
 ];
-export interface Part {id:string;name:string;conceptId:string;system:SystemId;chunk:number;positions:number;normals:number;indices:number;vertexCount:number;indexCount:number;bounds:[number[],number[]]}
+export interface Part {id:string;name:string;conceptId:string;system:SystemId;chunk:number;positions:number;normals:number;indices:number;vertexCount:number;indexCount:number;bounds:[number[],number[]];sourceColor?:string;sourceNode?:string;sourceUrl?:string;originalSourceLabel?:string;sourceLabelConflict?:string}
 export interface Concept {id:string;name:string;elements:string[]}
-export interface Atlas {version:string;sex?:'male';source?:string;scope?:string;parts:Part[];concepts:Concept[];chunks:{url:string;bytes:number;gzip?:string;gzipBytes?:number}[];triangles:number}
+export interface Atlas {version:string;sex?:'male'|'female'|'unspecified';source?:string;scope?:string;parts:Part[];concepts:Concept[];chunks:{url:string;bytes:number;gzip?:string;gzipBytes?:number}[];triangles:number}
 export type View = 'three-quarter'|'front'|'back'|'side';
-export interface SceneState {inspectorOpen?:boolean;explode:number;visible:SystemId[];selected:string[];isolate:boolean;view:View;rotate:boolean;reset:number}
+export interface SceneState {inspectorOpen?:boolean;explode:number;visible:SystemId[];selected:string[];isolate:boolean;view:View;rotate:boolean;reset:number;focus?:number;section?:{enabled:boolean;axis:'x'|'y'|'z';position:number};motion?:'none'|'heartbeat'|'breathing'|'blood-flow'|'nerve-signal';age?:number;healthyHabits?:boolean}
 export const DEFAULT_VISIBLE:SystemId[] = ['cardiac','sensory','skeletal','muscular','arterial','venous','nervous','respiratory','digestive','urinary','lymphatic','endocrine','reproductive','connective'];
+// Eleven teaching groups retain all fifteen independently controllable source layers.
+// Sensory structures belong to nervous; joints/connective tissue accompany skeletal.
+export const ANATOMICAL_SYSTEM_GROUPS:{id:string;nameAr:string;name:string;systems:SystemId[]}[]=[
+ {id:'skeletal',nameAr:'الهيكلي والمفاصل',name:'Skeletal',systems:['skeletal','connective']},
+ {id:'muscular',nameAr:'العضلي',name:'Muscular',systems:['muscular']},
+ {id:'cardiovascular',nameAr:'القلب والدورة الدموية',name:'Cardiovascular',systems:['cardiac','arterial','venous']},
+ {id:'nervous',nameAr:'العصبي والحواس',name:'Nervous',systems:['nervous','sensory']},
+ {id:'respiratory',nameAr:'التنفسي',name:'Respiratory',systems:['respiratory']},
+ {id:'digestive',nameAr:'الهضمي',name:'Digestive',systems:['digestive']},
+ {id:'urinary',nameAr:'البولي',name:'Urinary',systems:['urinary']},
+ {id:'lymphatic',nameAr:'اللمفاوي والمناعي',name:'Lymphatic',systems:['lymphatic']},
+ {id:'endocrine',nameAr:'الغدد الصماء',name:'Endocrine',systems:['endocrine']},
+ {id:'reproductive',nameAr:'التناسلي',name:'Reproductive',systems:['reproductive']},
+ {id:'integumentary',nameAr:'الجلد',name:'Integumentary',systems:['integumentary']},
+];
 export const EXPLANATIONS:Record<string,string> = {
  'heart':'A muscular pump in the chest. Its right side sends blood to the lungs; its left side sends blood through the systemic circulation.',
  'liver':'A large organ beneath the right side of the diaphragm. It processes absorbed nutrients, produces bile, and synthesizes many proteins carried in the blood.',
